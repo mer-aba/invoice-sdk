@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "pdfkit": "^0.21.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pdfkit": "^0.17.7",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
+    "tsup": "^9.0.0",
+    "typedoc": "^0.28.20",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
